@@ -160,9 +160,9 @@ What we changed in the house sales: we kept homes for one family with a normal s
 
 What we changed in the bank data: we divided the rows into these two files at random, numbered the calls in their order in time, and gave the answer column the name `said_yes`.
 
-- **`data/text_messages.csv`** holds 3,901 text messages, 452 of them spam. The source is [SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) by T. Almeida and J. Gomez Hidalgo, from the UCI Machine Learning Repository, under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licence.
+- **`data/text_messages.csv`** holds 3,758 text messages, 343 of them spam. The source is [SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) by T. Almeida and J. Gomez Hidalgo, from the UCI Machine Learning Repository, under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licence.
 
-What we changed in the messages: these are real messages, so we wrote long numbers with zeros, replaced web and mail addresses and postcodes, and left out repeated, personal and unsuitable messages. If you still find one that should not be here, please open an issue and we take it out.
+What we changed in the messages: these are real messages, so we wrote long numbers with zeros, replaced web and mail addresses and postcodes, and left out repeated, almost repeated, personal and unsuitable messages. If you still find one that should not be here, please open an issue and we take it out.
 
 - **`data/flat_sales.csv`** holds 40,000 sales of public flats in Singapore, from 2017 to 2026. It contains information from "Resale flat prices based on registration date from Jan-2017 onwards" by the Housing and Development Board, accessed on 24 December 2026 from [data.gov.sg](https://data.gov.sg/datasets/d_8b84c4ee58e3cfc0ece0d773c8ca6abc/view), which is made available under the terms of the [Singapore Open Data Licence version 1.0](https://data.gov.sg/open-data-licence).
 
