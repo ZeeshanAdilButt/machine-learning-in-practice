@@ -16,10 +16,11 @@ The notebooks for the course Machine Learning in Practice, by Zeeshan Adil. Each
 | 2.2 One house is a row of numbers | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-02/02.02-one-house-is-a-row-of-numbers.ipynb) |
 | 2.3 Many houses make a matrix | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-02/02.03-many-houses-make-a-matrix.ipynb) |
 | 2.4 Calculate on a whole column | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-02/02.04-calculate-on-a-whole-column.ipynb) |
-| 2.5 Load thousands of real sales | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-02/02.05-load-thousands-of-real-sales.ipynb) |
-| 2.6 Ask the table a question | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-02/02.06-ask-the-table-a-question.ipynb) |
-| 2.7 Draw your first charts | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-02/02.07-draw-your-first-charts.ipynb) |
-| 2.8 Project: the most space for the money | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-02/02.08-project-the-most-space-for-the-money.ipynb) |
+| 2.5 King and queen as rows of numbers | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-02/02.05-king-and-queen-as-rows-of-numbers.ipynb) |
+| 2.6 Load thousands of real sales | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-02/02.06-load-thousands-of-real-sales.ipynb) |
+| 2.7 Ask the table a question | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-02/02.07-ask-the-table-a-question.ipynb) |
+| 2.8 Draw your first charts | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-02/02.08-draw-your-first-charts.ipynb) |
+| 2.9 Project: the most space for the money | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-02/02.09-project-the-most-space-for-the-money.ipynb) |
 
 ## Module 3: Read the data first
 
