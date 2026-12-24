@@ -106,6 +106,18 @@ The notebooks for the course Machine Learning in Practice, by Zeeshan Adil. Each
 | 9.5 Tune the few settings that matter | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-09/09.05-tune-the-few-settings-that-matter.ipynb) |
 | 9.6 Project: three models, two problems | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-09/09.06-project-three-models-two-problems.ipynb) |
 
+## Module 10: Check a model before people use it
+
+| Chapter | Notebook |
+|---|---|
+| 10.1 A new market: flats in Singapore | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-10/10.01-a-new-market-flats-in-singapore.ipynb) |
+| 10.2 What does the model rely on? | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-10/10.02-what-does-the-model-rely-on.ipynb) |
+| 10.3 Useful is not the same as cause | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-10/10.03-useful-is-not-the-same-as-cause.ipynb) |
+| 10.4 Where is it most wrong? | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-10/10.04-where-is-it-most-wrong.ipynb) |
+| 10.5 When the world changes | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-10/10.05-when-the-world-changes.ipynb) |
+| 10.6 Save it, and guard the door | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-10/10.06-save-it-and-guard-the-door.ipynb) |
+| 10.7 Project: a price tool with a description | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-10/10.07-project-a-price-tool-with-a-description.ipynb) |
+
 ## Module 11: From tables to pictures and text
 
 | Chapter | Notebook |
@@ -145,3 +157,7 @@ What we changed in the bank data: we divided the rows into these two files at ra
 - **`data/text_messages.csv`** holds 3,901 text messages, 452 of them spam. The source is [SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) by T. Almeida and J. Gomez Hidalgo, from the UCI Machine Learning Repository, under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licence.
 
 What we changed in the messages: these are real messages, so we wrote long numbers with zeros, replaced web and mail addresses and postcodes, and left out repeated, personal and unsuitable messages. If you still find one that should not be here, please open an issue and we take it out.
+
+- **`data/flat_sales.csv`** holds 40,000 sales of public flats in Singapore, from 2017 to 2026. It contains information from "Resale flat prices based on registration date from Jan-2017 onwards" by the Housing and Development Board, accessed on 24 December 2026 from [data.gov.sg](https://data.gov.sg/datasets/d_8b84c4ee58e3cfc0ece0d773c8ca6abc/view), which is made available under the terms of the [Singapore Open Data Licence version 1.0](https://data.gov.sg/open-data-licence).
+
+What we changed in the flat sales: we drew a part of the sales at random, gave the columns plain names, left out the block and the street, and wrote the rest of the lease as a number of years. The board does not check or support this course.
