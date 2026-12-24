@@ -95,6 +95,18 @@ The notebooks for the course Machine Learning in Practice, by Zeeshan Adil. Each
 | 8.6 Choose the cut-off from the cost | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-08/08.06-choose-the-cut-off-from-the-cost.ipynb) |
 | 8.7 Project: who should the bank call? | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-08/08.07-project-who-should-the-bank-call.ipynb) |
 
+## Module 11: From tables to pictures and text
+
+| Chapter | Notebook |
+|---|---|
+| 11.1 A picture is a matrix | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-11/11.01-a-picture-is-a-matrix.ipynb) |
+| 11.2 Ten possible answers | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-11/11.02-ten-possible-answers.ipynb) |
+| 11.3 One neuron is a sum and a bend | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-11/11.03-one-neuron-is-a-sum-and-a-bend.ipynb) |
+| 11.4 Layers of neurons | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-11/11.04-layers-of-neurons.ipynb) |
+| 11.5 Project: read handwritten digits | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-11/11.05-project-read-handwritten-digits.ipynb) |
+| 11.6 A message is a row of counts | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-11/11.06-a-message-is-a-row-of-counts.ipynb) |
+| 11.7 From counts to today's AI | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-11/11.07-from-counts-to-todays-ai.ipynb) |
+
 More notebooks come with each new module.
 
 ## Run them on your own computer
@@ -117,3 +129,7 @@ What we changed in the house sales: we kept homes for one family with a normal s
 - **`data/bank_calls_locked.csv`** holds 9,043 other customers from the same source. Project 8.7 opens it once, at the end. Please do not look at it before.
 
 What we changed in the bank data: we divided the rows into these two files at random, numbered the calls in their order in time, and gave the answer column the name `said_yes`.
+
+- **`data/text_messages.csv`** holds 3,901 text messages, 452 of them spam. The source is [SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) by T. Almeida and J. Gomez Hidalgo, from the UCI Machine Learning Repository, under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licence.
+
+What we changed in the messages: these are real messages, so we wrote long numbers with zeros, replaced web and mail addresses and postcodes, and left out repeated, personal and unsuitable messages. If you still find one that should not be here, please open an issue and we take it out.
