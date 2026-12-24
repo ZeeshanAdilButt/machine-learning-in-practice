@@ -95,6 +95,17 @@ The notebooks for the course Machine Learning in Practice, by Zeeshan Adil. Each
 | 8.6 Choose the cut-off from the cost | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-08/08.06-choose-the-cut-off-from-the-cost.ipynb) |
 | 8.7 Project: who should the bank call? | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-08/08.07-project-who-should-the-bank-call.ipynb) |
 
+## Module 9: Trees and forests
+
+| Chapter | Notebook |
+|---|---|
+| 9.1 A model made of questions | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-09/09.01-a-model-made-of-questions.ipynb) |
+| 9.2 How a tree picks its question | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-09/09.02-how-a-tree-picks-its-question.ipynb) |
+| 9.3 Many trees, one average | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-09/09.03-many-trees-one-average.ipynb) |
+| 9.4 Trees that fix mistakes | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-09/09.04-trees-that-fix-mistakes.ipynb) |
+| 9.5 Tune the few settings that matter | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-09/09.05-tune-the-few-settings-that-matter.ipynb) |
+| 9.6 Project: three models, two problems | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-09/09.06-project-three-models-two-problems.ipynb) |
+
 ## Module 11: From tables to pictures and text
 
 | Chapter | Notebook |
@@ -122,6 +133,7 @@ Run the cells from the top. If you see an error that a name is not defined, choo
 
 - **The six houses** in the first chapters are made up.
 - **`data/house_sales_learning.csv`** holds 10,749 sales of homes for one family in Washington DC, from 2021 to 2025. The source is [Open Data DC](https://opendata.dc.gov/): Computer Assisted Mass Appraisal (Residential) and Address Points, both under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licence. The city collected the data for property tax.
+- **`data/house_sales_locked.csv`** holds 2,688 other sales from the same source. Project 9.6 opens it once, at the end. Please do not look at it before.
 
 What we changed in the house sales: we kept homes for one family with a normal sale and a known area, gave the columns plain names, counted a half bathroom as 0.5, rounded the map position, and left out the parcel numbers. We put a part of the sales aside for a later project. Mistakes and gaps in the records are still there, because the course teaches how to find them. The city keeps only the latest record of a house, so a few facts, such as the year of remodeling, can be later than the sale. The city does not check or support this course.
 
