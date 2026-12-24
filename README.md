@@ -172,7 +172,7 @@ What we changed in the flat sales: we drew a part of the sales at random, gave t
 
 All three come from the UCI Machine Learning Repository, under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licence.
 
-- **`data/bike_hours.csv`**: 17,379 hours of bike rentals in Washington DC, 2011 and 2012. The source is [Bike Sharing](https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset) by H. Fanaee-T and J. Gama ("Event labeling combining ensemble detectors and background knowledge", Progress in Artificial Intelligence, 2013).
+- **`data/bike_hours.csv`**: 17,379 hours of bike rentals in Washington DC, 2011 and 2012. The source is [Bike Sharing](https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset) by H. Fanaee-T, with a paper by H. Fanaee-T and J. Gama ("Event labeling combining ensemble detectors and background knowledge", Progress in Artificial Intelligence, 2013).
 - **`data/taipei_homes.csv`**: 414 home sales in Xindian, New Taipei City, 2012 and 2013. The source is [Real Estate Valuation](https://archive.ics.uci.edu/dataset/477/real+estate+valuation+data+set) by I-C. Yeh.
 - **`data/shop_visits.csv`**: 12,330 visits to an online shop. The source is [Online Shoppers Purchasing Intention](https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset) by C. Sakar and Y. Kastro.
 
