@@ -47,6 +47,18 @@ The notebooks for the course Machine Learning in Practice, by Zeeshan Adil. Each
 | 4.7 Price every house in one line | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-04/04.07-price-every-house-in-one-line.ipynb) |
 | 4.8 Project: beat the simple guess | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-04/04.08-project-beat-the-simple-guess.ipynb) |
 
+## Module 5: How a model learns
+
+| Chapter | Notebook |
+|---|---|
+| 5.1 Every slope has an error | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-05/05.01-every-slope-has-an-error.ipynb) |
+| 5.2 Which way is down? | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-05/05.02-which-way-is-down.ipynb) |
+| 5.3 Walk down the valley | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-05/05.03-walk-down-the-valley.ipynb) |
+| 5.4 Two numbers, two derivatives | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-05/05.04-two-numbers-two-derivatives.ipynb) |
+| 5.5 A shortcut for the nudge | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-05/05.05-a-shortcut-for-the-nudge.ipynb) |
+| 5.6 Put columns on the same scale | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-05/05.06-put-columns-on-the-same-scale.ipynb) |
+| 5.7 Project: write a model that learns | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-05/05.07-project-write-a-model-that-learns.ipynb) |
+
 More notebooks come with each new module.
 
 ## Run them on your own computer
