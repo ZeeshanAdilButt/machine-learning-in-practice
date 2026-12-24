@@ -59,6 +59,42 @@ The notebooks for the course Machine Learning in Practice, by Zeeshan Adil. Each
 | 5.6 Put columns on the same scale | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-05/05.06-put-columns-on-the-same-scale.ipynb) |
 | 5.7 Project: write a model that learns | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-05/05.07-project-write-a-model-that-learns.ipynb) |
 
+## Module 6: Make the score true
+
+| Chapter | Notebook |
+|---|---|
+| 6.1 A model that memorises | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-06/06.01-a-model-that-memorises.ipynb) |
+| 6.2 Keep the weights small | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-06/06.02-keep-the-weights-small.ipynb) |
+| 6.3 The check group wears out | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-06/06.03-the-check-group-wears-out.ipynb) |
+| 6.4 Every house takes a turn | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-06/06.04-every-house-takes-a-turn.ipynb) |
+| 6.5 How sure is this score? | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-06/06.05-how-sure-is-this-score.ipynb) |
+| 6.6 When the answer leaks in | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-06/06.06-when-the-answer-leaks-in.ipynb) |
+| 6.7 Project: find five planted mistakes | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-06/06.07-project-find-five-planted-mistakes.ipynb) |
+
+## Module 7: Give the model better columns
+
+| Chapter | Notebook |
+|---|---|
+| 7.1 Turn names into columns | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-07/07.01-turn-names-into-columns.ipynb) |
+| 7.2 Fill gaps and leave a mark | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-07/07.02-fill-gaps-and-leave-a-mark.ipynb) |
+| 7.3 Think in percentages | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-07/07.03-think-in-percentages.ipynb) |
+| 7.4 Make a column from what you know | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-07/07.04-make-a-column-from-what-you-know.ipynb) |
+| 7.5 One object for all the steps | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-07/07.05-one-object-for-all-the-steps.ipynb) |
+| 7.6 Is the new model really better? | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-07/07.06-is-the-new-model-really-better.ipynb) |
+| 7.7 Project: beat your own model | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-07/07.07-project-beat-your-own-model.ipynb) |
+
+## Module 8: Answer yes or no
+
+| Chapter | Notebook |
+|---|---|
+| 8.1 A chance instead of a price | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-08/08.01-a-chance-instead-of-a-price.ipynb) |
+| 8.2 From a score to a chance | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-08/08.02-from-a-score-to-a-chance.ipynb) |
+| 8.3 Being sure and wrong | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-08/08.03-being-sure-and-wrong.ipynb) |
+| 8.4 Right most of the time, and useless | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-08/08.04-right-most-of-the-time-and-useless.ipynb) |
+| 8.5 Two questions about the yes answers | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-08/08.05-two-questions-about-the-yes-answers.ipynb) |
+| 8.6 Choose the cut-off from the cost | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-08/08.06-choose-the-cut-off-from-the-cost.ipynb) |
+| 8.7 Project: who should the bank call? | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-08/08.07-project-who-should-the-bank-call.ipynb) |
+
 More notebooks come with each new module.
 
 ## Run them on your own computer
@@ -75,4 +111,9 @@ Run the cells from the top. If you see an error that a name is not defined, choo
 - **The six houses** in the first chapters are made up.
 - **`data/house_sales_learning.csv`** holds 10,749 sales of homes for one family in Washington DC, from 2021 to 2025. The source is [Open Data DC](https://opendata.dc.gov/): Computer Assisted Mass Appraisal (Residential) and Address Points, both under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licence. The city collected the data for property tax.
 
-What we changed: we kept homes for one family with a normal sale and a known area, gave the columns plain names, counted a half bathroom as 0.5, rounded the map position, and left out the parcel numbers. We put a part of the sales aside for a later project. Mistakes and gaps in the records are still there, because the course teaches how to find them. The city does not check or support this course.
+What we changed in the house sales: we kept homes for one family with a normal sale and a known area, gave the columns plain names, counted a half bathroom as 0.5, rounded the map position, and left out the parcel numbers. We put a part of the sales aside for a later project. Mistakes and gaps in the records are still there, because the course teaches how to find them. The city does not check or support this course.
+
+- **`data/bank_calls_learning.csv`** holds 36,168 customers of a bank in Portugal and their last call, from 2008 to 2010. The source is [Bank Marketing](https://archive.ics.uci.edu/dataset/222/bank+marketing) by S. Moro, P. Cortez and P. Rita, from the UCI Machine Learning Repository, under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licence. There are no names in it.
+- **`data/bank_calls_locked.csv`** holds 9,043 other customers from the same source. Project 8.7 opens it once, at the end. Please do not look at it before.
+
+What we changed in the bank data: we divided the rows into these two files at random, numbered the calls in their order in time, and gave the answer column the name `said_yes`.
