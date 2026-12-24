@@ -130,6 +130,12 @@ The notebooks for the course Machine Learning in Practice, by Zeeshan Adil. Each
 | 11.6 A message is a row of counts | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-11/11.06-a-message-is-a-row-of-counts.ipynb) |
 | 11.7 From counts to today's AI | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-11/11.07-from-counts-to-todays-ai.ipynb) |
 
+## Module 12: Your own model, start to finish
+
+| Chapter | Notebook |
+|---|---|
+| 12.1 Your own model, start to finish | [Open in Google Colab](https://colab.research.google.com/github/ZeeshanAdilButt/machine-learning-in-practice/blob/main/module-12/12.01-your-own-model-start-to-finish.ipynb) |
+
 More notebooks come with each new module.
 
 ## Run them on your own computer
@@ -161,3 +167,13 @@ What we changed in the messages: these are real messages, so we wrote long numbe
 - **`data/flat_sales.csv`** holds 40,000 sales of public flats in Singapore, from 2017 to 2026. It contains information from "Resale flat prices based on registration date from Jan-2017 onwards" by the Housing and Development Board, accessed on 24 December 2026 from [data.gov.sg](https://data.gov.sg/datasets/d_8b84c4ee58e3cfc0ece0d773c8ca6abc/view), which is made available under the terms of the [Singapore Open Data Licence version 1.0](https://data.gov.sg/open-data-licence).
 
 What we changed in the flat sales: we drew a part of the sales at random, gave the columns plain names, left out the block and the street, and wrote the rest of the lease as a number of years. The board does not check or support this course.
+
+### The three tables of the final project
+
+All three come from the UCI Machine Learning Repository, under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licence.
+
+- **`data/bike_hours.csv`**: 17,379 hours of bike rentals in Washington DC, 2011 and 2012. The source is [Bike Sharing](https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset) by H. Fanaee-T and J. Gama ("Event labeling combining ensemble detectors and background knowledge", Progress in Artificial Intelligence, 2013).
+- **`data/taipei_homes.csv`**: 414 home sales in Xindian, New Taipei City, 2012 and 2013. The source is [Real Estate Valuation](https://archive.ics.uci.edu/dataset/477/real+estate+valuation+data+set) by I-C. Yeh.
+- **`data/shop_visits.csv`**: 12,330 visits to an online shop. The source is [Online Shoppers Purchasing Intention](https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset) by C. Sakar and Y. Kastro.
+
+What we changed: plain column names, names in place of codes, and weather in normal units. No row was taken out. We left the difficulties of the tables in on purpose, because finding them is part of the project.
